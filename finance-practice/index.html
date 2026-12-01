@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142c24">
+  <meta name="description" content="金融市場常識、專業必勝考題及職業道德的金融證照練習題庫。">
+  <title>金融刷題室</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="quiz.css">
+  <script defer src="questions.js"></script>
+  <script defer src="quiz-views.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">跳到主要內容</a>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#home" aria-label="金融刷題室首頁">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span><strong>金融刷題室</strong><small>金融證照練習題庫</small></span>
+      </a>
+      <nav id="nav" aria-label="主要導覽">
+        <a href="#home" data-page="home"><span class="nav-icon icon-grid" aria-hidden="true"></span>練習總覽</a>
+        <a href="#wrong" data-page="wrong"><span class="nav-icon icon-repeat" aria-hidden="true">↻</span>錯題本<span id="wrong-nav-count" class="nav-count"></span></a>
+        <a href="#saved" data-page="saved"><span class="nav-icon icon-bookmark" aria-hidden="true"></span>收藏題目</a>
+        <a href="#history" data-page="history"><span class="nav-icon icon-history" aria-hidden="true"></span>練習紀錄</a>
+      </nav>
+      <div class="sidebar-foot"><span aria-hidden="true">◉</span> 進度儲存於此瀏覽器</div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar"><span id="page-label">練習總覽</span><span class="bank-status"><span class="bank-indicator" aria-hidden="true"></span><span id="header-count"></span></span></header>
+      <main id="content" tabindex="-1"></main>
+      <footer class="main-footer">金融刷題室 <span aria-hidden="true">·</span> 題庫依三份 PDF 原始答案整理</footer>
+    </div>
+  </div>
+  <div id="notice" class="sr-only" role="status"></div>
+</body>
+</html>
